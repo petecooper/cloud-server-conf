@@ -30,7 +30,7 @@ if [ -f "/usr/bin/duf" ] ; then
     duf --only local --only-fs ext4,xfs --output mountpoint,size,used,avail,usage --width 115
 fi
 
-if [  -f "/swapfile" ] ; then
+if [  -f "/etc/cloud/cloud-init.disabled" ] ; then
 	echo -e '[\xE2\x9C\x94] `cloud-init` disabled.' ; else
 	echo -e '*************************\n* [\xE2\x9C\x98] Check `cloud-init`! *\n*************************' ;
 fi
