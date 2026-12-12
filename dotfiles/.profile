@@ -32,7 +32,7 @@ fi
 
 if [  -f "/etc/cloud/cloud-init.disabled" ] ; then
 	echo -e '[\xE2\x9C\x94] `cloud-init` disabled.' ; else
-	echo -e '*************************\n* [\xE2\x9C\x98] Check `cloud-init`! *\n*************************' ;
+	echo -e '***************************\n* [\xE2\x9C\x98] Check `cloud-init`! *\n***************************' ;
 fi
 
 if [  -f "/swapfile" ] ; then
