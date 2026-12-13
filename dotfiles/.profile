@@ -12,7 +12,7 @@ if [ -d "$HOME/.local/bin" ] ; then
     PATH="$HOME/.local/bin:$PATH"
 fi
 
-if [ -f "$HOME/.sysadmin-scripts-installed" ] ; then
+if [ -f "$HOME/.cloud-server-scripts-installed" ] ; then
     rm -rf $HOME/__/
     rm -rf $HOME/cloud-server-scripts/
     mkdir -p $HOME/__/
