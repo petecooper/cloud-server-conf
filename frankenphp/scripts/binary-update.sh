@@ -37,6 +37,11 @@ root:sudo \
 && sudo chmod -R \
 755 \
 /opt/frankenphp/frankenphp/binary/frankenphp \
+&& sudo tree \
+-aghpu \
+--dirsfirst \
+--du \
+/opt/frankenphp/frankenphp/binary/ \
 ; else \
 exit 1 \
 ; fi \
