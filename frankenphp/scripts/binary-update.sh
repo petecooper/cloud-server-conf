@@ -42,6 +42,9 @@ root:sudo \
 --dirsfirst \
 --du \
 /opt/frankenphp/frankenphp/binary/ \
+&& sudo \
+/opt/frankenphp/frankenphp/binary/frankenphp \
+--version \
 ; else \
 exit 1 \
 ; fi \
