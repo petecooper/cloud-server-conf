@@ -1,5 +1,6 @@
 #!/bin/bash
-if [ -f "/opt/frankenphp/frankenphp/binary/frankenphp-version.txt" ] ; then
+if [ -f "/opt/frankenphp/frankenphp/binary/frankenphp-version.txt" ] \
+; then \
 frankenphp_version="$(< /opt/frankenphp/frankenphp/binary/frankenphp-version.txt)" \
 && lscpu_arch=$(lscpu | grep Architecture | awk '{print $2}') \
 && if \
