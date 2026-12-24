@@ -26,7 +26,7 @@ root:sudo \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
 && sudo ls -al \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
-&& if sudo /opt/frankenphp/frankenphp/binary/frankenphp-new --version \
+&& if sudo /opt/frankenphp/frankenphp/binary/frankenphp-new --version > /dev/null 2>&1 \
 ; then \
 sudo mv \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
