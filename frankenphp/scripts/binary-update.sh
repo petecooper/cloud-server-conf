@@ -13,6 +13,8 @@ frankenphp_cpu_arch="aarch64" \
 ; then \
 frankenphp_cpu_arch="x86_64" \
 ; fi \
+&& rm -f \
+/opt/frankenphp/frankenphp/binary/frankenphp-new \
 && curl -Lo \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
 https://github.com/php/frankenphp/releases/download/v"$frankenphp_version"/frankenphp-linux-"$frankenphp_cpu_arch" \
