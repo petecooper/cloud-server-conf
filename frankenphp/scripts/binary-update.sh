@@ -18,7 +18,9 @@ frankenphp_cpu_arch="x86_64" \
 && curl -Lo \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
 https://github.com/php/frankenphp/releases/download/v"$frankenphp_version"/frankenphp-linux-"$frankenphp_cpu_arch" \
-&& mv \
+&& if /opt/frankenphp/frankenphp/binary/frankenphp-new --version \
+; then \
+mv \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
 /opt/frankenphp/frankenphp/binary/frankenphp \
 && chown \
@@ -26,5 +28,10 @@ root:sudo \
 /opt/frankenphp/frankenphp/binary/frankenphp \
 && chmod -R \
 755 \
-/opt/frankenphp/frankenphp/binary/frankenphp
-fi
+/opt/frankenphp/frankenphp/binary/frankenphp \
+; else \
+rm -f \
+/opt/frankenphp/frankenphp/binary/frankenphp-new \
+&& exit 1 \
+; fi \
+; fi
