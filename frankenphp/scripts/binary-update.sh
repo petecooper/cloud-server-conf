@@ -18,6 +18,8 @@ frankenphp_cpu_arch="x86_64" \
 && sudo curl -Lo \
 /opt/frankenphp/frankenphp/binary/frankenphp-new \
 https://github.com/php/frankenphp/releases/download/v"$frankenphp_version"/frankenphp-linux-"$frankenphp_cpu_arch" \
+&& sudo ls -al \
+/opt/frankenphp/frankenphp/binary/frankenphp-new \
 && if sudo /opt/frankenphp/frankenphp/binary/frankenphp-new --version \
 ; then \
 sudo mv \
