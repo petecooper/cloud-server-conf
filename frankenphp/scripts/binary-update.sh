@@ -30,8 +30,6 @@ root:sudo \
 755 \
 /opt/frankenphp/frankenphp/binary/frankenphp \
 ; else \
-rm -f \
-/opt/frankenphp/frankenphp/binary/frankenphp-new \
-&& exit 1 \
+exit 1 \
 ; fi \
 ; fi
